@@ -48,7 +48,461 @@
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar",
       "modrinth": "CVT4pFB2",
       "soloCliente": false
+    },
+    {
+      "archivo": "watermedia-3.0.4.jar",
+      "titulo": "3.0.4",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "tamano": 3481766,
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+      "modrinth": "G922NeHS",
+      "soloCliente": true
+    },
+    {
+      "archivo": "watermedia_binaries-3.0.4.jar",
+      "titulo": "3.0.4",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "tamano": 152516392,
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+      "modrinth": "4997XcoK",
+      "soloCliente": true
+    },
+    {
+      "archivo": "drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar",
+      "titulo": "Drippy Early Loading Module",
+      "sha1": "58489f977b834aace61b80df825dbb9c50e56391",
+      "tamano": 250997,
+      "url": "https://cdn.modrinth.com/data/k3TlcLvL/versions/iXKB6xq3/drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar",
+      "modrinth": "k3TlcLvL",
+      "soloCliente": true
+    },
+    {
+      "archivo": "antarchy-2.5.2+1.21.1-neoforge.jar",
+      "titulo": "Antarchy",
+      "sha1": "68f0ab4a3e8c8d51a8f0454bc671309a4684b0fd",
+      "tamano": 72369906,
+      "url": "https://cdn.modrinth.com/data/bnrJEOg5/versions/adGTUa6f/antarchy-2.5.2%2B1.21.1-neoforge.jar",
+      "modrinth": "bnrJEOg5",
+      "soloCliente": false
+    },
+    {
+      "archivo": "createaddition-1.7.2.jar",
+      "titulo": "Create Crafts \u0026 Additions",
+      "sha1": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+      "tamano": 1772844,
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+      "modrinth": "kU1G12Nn",
+      "soloCliente": false
+    },
+    {
+      "archivo": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "titulo": "Create Aeronautics",
+      "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+      "tamano": 33133981,
+      "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "modrinth": "oWaK0Q19",
+      "soloCliente": false
+    },
+    {
+      "archivo": "create-1.21.1-6.0.10.jar",
+      "titulo": "Create",
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+      "tamano": 19123767,
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+      "modrinth": "LNytGWDc",
+      "soloCliente": false
+    },
+    {
+      "archivo": "sable-neoforge-1.21.1-2.0.6.jar",
+      "titulo": "Sable",
+      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
+      "tamano": 12986135,
+      "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
+      "modrinth": "T9PomCSv",
+      "soloCliente": false
+    },
+    {
+      "archivo": "vista-1.21.1-6.1.0-neoforge.jar",
+      "titulo": "vista",
+      "sha1": "22b4054d5d222f6e56aaefe6ad4b639678137d1f",
+      "tamano": 5966522,
+      "url": "https://cdn.modrinth.com/data/zuARv1N7/versions/MwNhuimK/vista-1.21.1-6.1.0-neoforge.jar",
+      "modrinth": "zuARv1N7",
+      "soloCliente": false
+    },
+    {
+      "archivo": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "titulo": "Moonlight Lib",
+      "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
+      "tamano": 2394413,
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+      "modrinth": "twkfQtEc",
+      "soloCliente": false
+    },
+    {
+      "archivo": "bookofdragons-1.4.2-1.21.1.jar",
+      "titulo": "Book of Dragons",
+      "sha1": "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096",
+      "tamano": 13711192,
+      "url": "https://cdn.modrinth.com/data/fJee0CPJ/versions/j1PQ6mlI/bookofdragons-1.4.2-1.21.1.jar",
+      "modrinth": "fJee0CPJ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "faunaengine-1.3+1.21.1-neoforge.jar",
+      "titulo": "FAUNA Engine",
+      "sha1": "6895a5e4324930dd9538cff249fde2e434f67e58",
+      "tamano": 3819422,
+      "url": "https://cdn.modrinth.com/data/94WRYNtT/versions/jSD5oqK8/faunaengine-1.3%2B1.21.1-neoforge.jar",
+      "modrinth": "94WRYNtT",
+      "soloCliente": false
+    },
+    {
+      "archivo": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "titulo": "Just Enough Items (JEI)",
+      "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+      "tamano": 7104181,
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "modrinth": "u6dRKJwZ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "titulo": "MezzConfig",
+      "sha1": "9ccf250d2fa167a4b12634a0b273510b26e4f2de",
+      "tamano": 347845,
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "modrinth": "7tEfOcA7",
+      "soloCliente": false
+    },
+    {
+      "archivo": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "titulo": "Mouse Tweaks",
+      "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+      "tamano": 73938,
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "modrinth": "aC3cM3Vq",
+      "soloCliente": true
+    },
+    {
+      "archivo": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "titulo": "AppleSkin",
+      "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+      "tamano": 75804,
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "modrinth": "EsAfCjCV",
+      "soloCliente": false
+    },
+    {
+      "archivo": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "titulo": "Jade 🔍",
+      "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
+      "tamano": 726853,
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "modrinth": "nvQzSEkH",
+      "soloCliente": false
+    },
+    {
+      "archivo": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "titulo": "ModernFix",
+      "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+      "tamano": 643128,
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "modrinth": "nmDcB62a",
+      "soloCliente": false
+    },
+    {
+      "archivo": "curios-neoforge-9.6.1+1.21.1.jar",
+      "titulo": "Curios API",
+      "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+      "tamano": 411934,
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+      "modrinth": "vvuO3ImH",
+      "soloCliente": false
     }
   ],
-  "archivos": []
+  "archivos": [
+    {
+      "ruta": "config/drippyloadingscreen/options.txt",
+      "sha1": "990627bf9d42e8d347c4b87d77d8116d41745bb9",
+      "tamano": 4668,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_ajustes.png",
+      "sha1": "286c1a83780f6ad647ac79dc8b7f921bbe8cb924",
+      "tamano": 285,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_ajustes_hover.png",
+      "sha1": "cb5cd53c3cc1e41db9c7fa0ffe56ed8ad0286ee4",
+      "tamano": 284,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_drippy_marco.png",
+      "sha1": "fea2423e76bd57ef3dccb594946b0315b8a4bba7",
+      "tamano": 197,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_drippy_pueblo.png",
+      "sha1": "efea3bffd6bf2cef36bab6bc9ae631eb9a087705",
+      "tamano": 1934823,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_drippy_relleno.png",
+      "sha1": "24cfb877187f41c7512cb8dac3fe0912d7935094",
+      "tamano": 186,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_entrada.png",
+      "sha1": "6d8748c68acc4283f2eeb43806dde19ce9e56450",
+      "tamano": 265,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_entrada_clasica.png",
+      "sha1": "d08cfb293771680f84c3eeff2af942fe220373dd",
+      "tamano": 265,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_entrada_clasica_hover.png",
+      "sha1": "fcdd96765d3cb31a4b8e8fcd29284ccddb06ffb5",
+      "tamano": 263,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_entrada_hover.png",
+      "sha1": "e27e4a173a793c3451e580405ea3bcb368ce6c94",
+      "tamano": 263,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_logo_clasico.png",
+      "sha1": "f2054abd410e59620f26edd7f34dd323576dfcdb",
+      "tamano": 891920,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_secundario.png",
+      "sha1": "8e21054a86f7957adf4e85b177a8de95d52bb71b",
+      "tamano": 214,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_secundario_hover.png",
+      "sha1": "19ca7a55a27cbbbe972f72f0707479200acfd4fc",
+      "tamano": 212,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_ajustes.png",
+      "sha1": "50936cd6ea264cf0518162a37c99c711255f1736",
+      "tamano": 293,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_ajustes_hover.png",
+      "sha1": "352a60ad238bc1ce343974ca48b4672224f3c788",
+      "tamano": 290,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_entrar.png",
+      "sha1": "34b301ba0f5eb77325bd3fb78db51c440790cd6b",
+      "tamano": 438,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_entrar_hover.png",
+      "sha1": "36fb17d1351ad956f21a538d2ddde7d59392bc0f",
+      "tamano": 439,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_medio.png",
+      "sha1": "ccdfb674a1dec0bbd462dfbb5918bade43fe3066",
+      "tamano": 245,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_medio_hover.png",
+      "sha1": "b40d04788ea60a98f1db946b96e58f271e2c1864",
+      "tamano": 244,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_novedades.png",
+      "sha1": "67786b3e58d503aaf89f82caf272f421cdc339b1",
+      "tamano": 285,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/hc_winter_novedades_hover.png",
+      "sha1": "585b04e1284b8cb6eef6594a069909e6ea0a7b5a",
+      "tamano": 283,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_ancho.png",
+      "sha1": "9f49df183db411b7cfcf4785524cd8a4109375f8",
+      "tamano": 6380,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_ancho_hover.png",
+      "sha1": "26007cd0517a7071f6bf5a434d90c4dccbfa67da",
+      "tamano": 6407,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_ancho_off.png",
+      "sha1": "18d6f48ef5e4f86d9f222c61c6b5ad1689544223",
+      "tamano": 6359,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_jugar.png",
+      "sha1": "f608ade87a35caa00ab0c742d13325bc694e5aab",
+      "tamano": 6430,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_jugar_hover.png",
+      "sha1": "70916f7394261ca69776241b1be3cd3fffe9ea81",
+      "tamano": 6421,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_medio.png",
+      "sha1": "36d046b9cab1df003dc43fef99ffec5b6177ee38",
+      "tamano": 6190,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_medio_hover.png",
+      "sha1": "1e184cff4537aeb0329ada8bcc399c4c67977928",
+      "tamano": 6234,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_boton_medio_off.png",
+      "sha1": "75e0860359ac46d70dee7bf29b56a556ff997bc7",
+      "tamano": 6199,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_cabeza.png",
+      "sha1": "61e3e76167ecfde06babbfcf0e8c4df47d5808c8",
+      "tamano": 523006,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_fondo.jpg",
+      "sha1": "73d0de942faf30fb2f2bbfd4c886b0570fbe2534",
+      "tamano": 398503,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_logo.png",
+      "sha1": "13e9c661de3b1c2de13808265026fe8e2bac395b",
+      "tamano": 8270,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_menu.mp4",
+      "sha1": "c745331b9ab9c12589d1e0b75250d0b38c7118ea",
+      "tamano": 14945075,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/huevocraft_menu_fondo.png",
+      "sha1": "24f6ee274494b00d907e4c7d2237c31d3405975a",
+      "tamano": 59230,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/carga.png",
+      "sha1": "65b8f1aaab2092d652ced446c0b284adab330102",
+      "tamano": 709444,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/carga.txt",
+      "sha1": "942eef9737481a7b391e2c65ee6cbd7656fafdab",
+      "tamano": 56,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/cartel_3d.png",
+      "sha1": "f8bfc151759b99b30b85e956379ba73c091abc20",
+      "tamano": 1392848,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/huevo.png",
+      "sha1": "046f27c3a46223fb45663f516133dd8f824e70a4",
+      "tamano": 326360,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/menu.png",
+      "sha1": "0fb0b7058a7bacc94b92a32bd6d58c7ef03c3937",
+      "tamano": 648622,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/menu.txt",
+      "sha1": "b151da275c3b405430b68dac7bfe7fe7cd0c75d7",
+      "tamano": 53,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/assets/novedades/tarjeta.png",
+      "sha1": "6709debe13e043bcc0cc553e0cc0dba94a8fe6fd",
+      "tamano": 512,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/custom_gui_screens.txt",
+      "sha1": "b006245d10ad3fd63ad792ed8d45d501fa311aea",
+      "tamano": 287,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/customizablemenus.txt",
+      "sha1": "becf0506a11598157f55da3e7b70734308f7117d",
+      "tamano": 149,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/customization/huevocraft_carga_winter_arc.txt",
+      "sha1": "08a437e08e854df4d5e0e30dd6706bb95be61dce",
+      "tamano": 3420,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/customization/huevocraft_menu.txt",
+      "sha1": "89080e494e43b83dd801c763f802bc492e77194b",
+      "tamano": 5816,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/customization/huevocraft_novedades.txt",
+      "sha1": "8616aeda7519858998e3f1db0601462d1851e908",
+      "tamano": 3298,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/options.txt",
+      "sha1": "c695d736b6180f4e4c2d4e0b19dbcc6b92192c6a",
+      "tamano": 58,
+      "unaVez": false
+    }
+  ]
 }

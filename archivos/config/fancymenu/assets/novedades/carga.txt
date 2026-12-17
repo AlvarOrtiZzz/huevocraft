@@ -1,0 +1,4 @@
+^^^
+&lCarga Winter arc
+&rProgreso real al arrancar.
+^^^

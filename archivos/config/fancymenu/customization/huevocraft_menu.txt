@@ -1,0 +1,217 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797532000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  custom_menu_title = HuevoCraft
+}
+
+customization {
+  action = setscale
+  scale = 4.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+menu_background {
+  background_type = video
+  source = [source:local]/config/fancymenu/assets/huevocraft_menu.mp4
+  loop = true
+  volume = 0.0
+  play_in_editor = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = hc_logo
+  source = [source:local]/config/fancymenu/assets/hc_logo_clasico.png
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 12
+  y = -76
+  width = 177
+  height = 59
+  stay_on_screen = true
+  should_be_affected_by_decoration_overlays = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = hc_entrar
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 16
+  y = -9
+  width = 148
+  height = 26
+  stay_on_screen = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_winter_entrar.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_winter_entrar_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/hc_winter_entrar.png
+  label_base_color = #FFF1D1
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  should_be_affected_by_decoration_overlays = false
+  label = §lEntrar al servidor
+  navigatable = true
+  button_element_executable_block_identifier = hc_bloque
+  [executable_block:hc_bloque][type:generic] = [executables:hc_unirse;]
+  [executable_action_instance:hc_unirse][action_type:joinserver] = HuevoCraft.exaroton.me
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 16
+  y = 24
+  width = 60
+  height = 20
+  stay_on_screen = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_winter_medio.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_winter_medio_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/hc_winter_medio.png
+  label_base_color = #FFFFFF
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  should_be_affected_by_decoration_overlays = false
+  is_hidden = false
+  label = Mods
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 80
+  y = 24
+  width = 20
+  height = 20
+  stay_on_screen = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_winter_ajustes.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_winter_ajustes_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/hc_winter_ajustes.png
+  label_base_color = #FFFFFF
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  should_be_affected_by_decoration_overlays = false
+  is_hidden = false
+  label = §r
+  tooltip = Ajustes
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 104
+  y = 24
+  width = 60
+  height = 20
+  stay_on_screen = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_winter_medio.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_winter_medio_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/hc_winter_medio.png
+  label_base_color = #FFFFFF
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  should_be_affected_by_decoration_overlays = false
+  is_hidden = false
+  label = Salir
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = hc_nov_abrir
+  anchor_point = mid-left
+  x = 16
+  y = 51
+  width = 148
+  height = 20
+  should_be_affected_by_decoration_overlays = false
+  label = Novedades
+  navigatable = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_winter_novedades.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_winter_novedades_hover.png
+  label_base_color = #FFF1D1
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  button_element_executable_block_identifier = hc_nov_abrir_bloque
+  [executable_block:hc_nov_abrir_bloque][type:generic] = [executables:hc_nov_abrir_accion;]
+  [executable_action_instance:hc_nov_abrir_accion][action_type:opengui] = hc_winter_novedades
+}

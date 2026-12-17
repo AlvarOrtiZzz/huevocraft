@@ -1,0 +1,145 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = hc_winter_novedades
+  is_enabled = true
+  layout_index = 0
+}
+
+customization {
+  action = setscale
+  scale = 4.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/hc_drippy_pueblo.png
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = hc_nov_cartel_3d
+  source = [source:local]/config/fancymenu/assets/novedades/cartel_3d.png
+  anchor_point = mid-centered
+  x = -106
+  y = -129
+  width = 212
+  height = 71
+  should_be_affected_by_decoration_overlays = false
+}
+
+element {
+  element_type = image
+  instance_identifier = hc_nov_menu_marco
+  anchor_point = mid-centered
+  x = -216
+  y = -57
+  width = 212
+  height = 124
+  should_be_affected_by_decoration_overlays = false
+  source = [source:local]/config/fancymenu/assets/novedades/tarjeta.png
+}
+
+
+element {
+  element_type = image
+  instance_identifier = hc_nov_menu_foto
+  anchor_point = mid-centered
+  x = -212
+  y = -53
+  width = 204
+  height = 84
+  should_be_affected_by_decoration_overlays = false
+  source = [source:local]/config/fancymenu/assets/novedades/menu.png
+}
+
+
+element {
+  element_type = text_v2
+  instance_identifier = hc_nov_menu_texto
+  anchor_point = mid-centered
+  x = -212
+  y = 38
+  width = 204
+  height = 25
+  should_be_affected_by_decoration_overlays = false
+  source_mode = resource
+  source = [source:local]/config/fancymenu/assets/novedades/menu.txt
+  interactable = false
+  enable_scrolling = false
+}
+
+
+element {
+  element_type = image
+  instance_identifier = hc_nov_carga_marco
+  anchor_point = mid-centered
+  x = 4
+  y = -57
+  width = 212
+  height = 124
+  should_be_affected_by_decoration_overlays = false
+  source = [source:local]/config/fancymenu/assets/novedades/tarjeta.png
+}
+
+
+element {
+  element_type = image
+  instance_identifier = hc_nov_carga_foto
+  anchor_point = mid-centered
+  x = 8
+  y = -53
+  width = 204
+  height = 84
+  should_be_affected_by_decoration_overlays = false
+  source = [source:local]/config/fancymenu/assets/novedades/carga.png
+}
+
+
+element {
+  element_type = text_v2
+  instance_identifier = hc_nov_carga_texto
+  anchor_point = mid-centered
+  x = 8
+  y = 38
+  width = 204
+  height = 25
+  should_be_affected_by_decoration_overlays = false
+  source_mode = resource
+  source = [source:local]/config/fancymenu/assets/novedades/carga.txt
+  interactable = false
+  enable_scrolling = false
+}
+
+
+element {
+  element_type = custom_button
+  instance_identifier = hc_nov_volver
+  anchor_point = mid-centered
+  x = -66
+  y = 83
+  width = 132
+  height = 22
+  should_be_affected_by_decoration_overlays = false
+  label = Volver al menú
+  navigatable = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_secundario.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_secundario_hover.png
+  label_base_color = #FFF1D1
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  button_element_executable_block_identifier = hc_nov_volver_bloque
+  [executable_block:hc_nov_volver_bloque][type:generic] = [executables:hc_nov_volver_accion;]
+  [executable_action_instance:hc_nov_volver_accion][action_type:closegui] = true
+}
