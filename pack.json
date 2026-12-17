@@ -489,6 +489,24 @@
       "url": "https://cdn.modrinth.com/data/7mLhyqIY/versions/k8wIAiWT/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
       "modrinth": "7mLhyqIY",
       "soloCliente": false
+    },
+    {
+      "archivo": "waystones-neoforge-1.21.1-21.1.48.jar",
+      "titulo": "Waystones",
+      "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+      "tamano": 1254655,
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
+      "modrinth": "LOpKHB2A",
+      "soloCliente": false
+    },
+    {
+      "archivo": "balm-neoforge-1.21.1-21.0.68.jar",
+      "titulo": "Balm",
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+      "tamano": 786009,
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+      "modrinth": "MBAkmtvl",
+      "soloCliente": false
     }
   ],
   "archivos": [
