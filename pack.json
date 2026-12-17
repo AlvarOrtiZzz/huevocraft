@@ -219,6 +219,42 @@
       "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
       "modrinth": "vvuO3ImH",
       "soloCliente": false
+    },
+    {
+      "archivo": "architectury-13.0.12-neoforge.jar",
+      "titulo": "Architectury API",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "tamano": 584731,
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "modrinth": "lhGA9TYQ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "anthology-1.2.0+1.21.1-neoforge.jar",
+      "titulo": "Anthology: Time \u0026 Space API",
+      "sha1": "826d4ce2854a404d679a2f71e00a33832e297f3d",
+      "tamano": 696611,
+      "url": "https://cdn.modrinth.com/data/L7cI8p0P/versions/blh1UwW1/anthology-1.2.0%2B1.21.1-neoforge.jar",
+      "modrinth": "L7cI8p0P",
+      "soloCliente": false
+    },
+    {
+      "archivo": "integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "titulo": "Integrated API",
+      "sha1": "01880bf21699d2286ca83543e743a899116af132",
+      "tamano": 504189,
+      "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/wXucvJM3/integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "modrinth": "V6fKbpBN",
+      "soloCliente": false
+    },
+    {
+      "archivo": "antos-neoforge-1.21.1-1.7.1.jar",
+      "titulo": "AntOS Computer | Quests + Guidebook",
+      "sha1": "e0588d9296e7a096f20ead826c2ab286b89e022a",
+      "tamano": 3044257,
+      "url": "https://cdn.modrinth.com/data/MzU6Lh9B/versions/knx8VGkt/antos-neoforge-1.21.1-1.7.1.jar",
+      "modrinth": "MzU6Lh9B",
+      "soloCliente": false
     }
   ],
   "archivos": [
