@@ -277,8 +277,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "2376fb29b5d0406abdf1d5789c104a2780b3c0ce",
-      "tamano": 221333,
+      "sha1": "c87862d74a0884f59dfc80ddc119b35802306c7f",
+      "tamano": 223892,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -435,6 +435,24 @@
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
       "modrinth": "qyVF9oeo",
       "soloCliente": false
+    },
+    {
+      "archivo": "entity_model_features-3.3.16-1.21-neoforge.jar",
+      "titulo": "[EMF] Entity Model Features",
+      "sha1": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
+      "tamano": 675554,
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "modrinth": "4I1XuqiY",
+      "soloCliente": true
+    },
+    {
+      "archivo": "entity_texture_features-7.2.10-1.21-neoforge.jar",
+      "titulo": "[ETF] Entity Texture Features",
+      "sha1": "e3ff52468be00af0f75799b869583c6e1b34a571",
+      "tamano": 836796,
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/KzRgQ9YJ/entity_texture_features-7.2.10-1.21-neoforge.jar",
+      "modrinth": "BVzZfTc1",
+      "soloCliente": true
     }
   ],
   "archivos": [
@@ -718,6 +736,12 @@
       "ruta": "config/fancymenu/options.txt",
       "sha1": "c695d736b6180f4e4c2d4e0b19dbcc6b92192c6a",
       "tamano": 58,
+      "unaVez": false
+    },
+    {
+      "ruta": "resourcepacks/FreshAnimations.zip",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+      "tamano": 742790,
       "unaVez": false
     }
   ]
