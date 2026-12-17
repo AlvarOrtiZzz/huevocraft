@@ -12,6 +12,11 @@
   "fondoSha1": "",
   "icono": "icono.png",
   "iconoSha1": "8f0e2894c140017ad8d43488f9569df5e29837d0",
+  "launcher": {
+    "archivo": "launcher/launcher.exe",
+    "sha1": "26d277d28ed52e68b718bdba51c8d5670436bc38",
+    "version": "2.0.0.0"
+  },
   "mods": [
     {
       "archivo": "drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
