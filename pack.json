@@ -264,6 +264,24 @@
       "url": "https://cdn.modrinth.com/data/lgD8igI0/versions/oBkwqzxe/sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
       "modrinth": "lgD8igI0",
       "soloCliente": false
+    },
+    {
+      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "titulo": "Geckolib",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "tamano": 639024,
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "modrinth": "8BmcQJ2H",
+      "soloCliente": false
+    },
+    {
+      "archivo": "huevocraft-1.0.0.jar",
+      "titulo": "huevocraft-1.0.0",
+      "sha1": "2376fb29b5d0406abdf1d5789c104a2780b3c0ce",
+      "tamano": 221333,
+      "url": "",
+      "modrinth": "",
+      "soloCliente": false
     }
   ],
   "archivos": [
