@@ -282,6 +282,15 @@
       "url": "",
       "modrinth": "",
       "soloCliente": false
+    },
+    {
+      "archivo": "ferritecore-7.0.3-neoforge.jar",
+      "titulo": "FerriteCore",
+      "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+      "tamano": 121559,
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+      "modrinth": "uXXizFIs",
+      "soloCliente": false
     }
   ],
   "archivos": [
