@@ -255,6 +255,15 @@
       "url": "https://cdn.modrinth.com/data/MzU6Lh9B/versions/knx8VGkt/antos-neoforge-1.21.1-1.7.1.jar",
       "modrinth": "MzU6Lh9B",
       "soloCliente": false
+    },
+    {
+      "archivo": "sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
+      "titulo": "Sizeable Foliage",
+      "sha1": "31726f917fd25a99bd30d1bd7625aab65d42e58b",
+      "tamano": 209351,
+      "url": "https://cdn.modrinth.com/data/lgD8igI0/versions/oBkwqzxe/sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
+      "modrinth": "lgD8igI0",
+      "soloCliente": false
     }
   ],
   "archivos": [
