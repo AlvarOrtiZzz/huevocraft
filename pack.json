@@ -291,6 +291,150 @@
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
       "modrinth": "uXXizFIs",
       "soloCliente": false
+    },
+    {
+      "archivo": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "titulo": "Lithium",
+      "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
+      "tamano": 774220,
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "modrinth": "gvQqBUqZ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "titulo": "Entity Culling",
+      "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+      "tamano": 1526850,
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "modrinth": "NNAgCjsB",
+      "soloCliente": true
+    },
+    {
+      "archivo": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "titulo": "ImmediatelyFast",
+      "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
+      "tamano": 368896,
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "modrinth": "5ZwdcRci",
+      "soloCliente": true
+    },
+    {
+      "archivo": "veil_bonk-1.21.1-0.3.4-neoforge.jar",
+      "titulo": "Veil Bonk",
+      "sha1": "ab7bfabc14a7759ba21b2a348ad184fa2bbb9e26",
+      "tamano": 262977,
+      "url": "https://cdn.modrinth.com/data/uS8gMGuE/versions/WLqv0cLZ/veil_bonk-1.21.1-0.3.4-neoforge.jar",
+      "modrinth": "uS8gMGuE",
+      "soloCliente": true
+    },
+    {
+      "archivo": "veil-neoforge-1.21.1-4.6.0.jar",
+      "titulo": "Veil",
+      "sha1": "c5e0f33f0e49d3838331b12cbbee167474fddca8",
+      "tamano": 3408731,
+      "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/MI5M3dWo/veil-neoforge-1.21.1-4.6.0.jar",
+      "modrinth": "3KUWeVhG",
+      "soloCliente": false
+    },
+    {
+      "archivo": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+      "titulo": "Sodium Extra",
+      "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
+      "tamano": 483383,
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
+      "modrinth": "PtjYWJkn",
+      "soloCliente": true
+    },
+    {
+      "archivo": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "titulo": "Sodium",
+      "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+      "tamano": 1298426,
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+      "modrinth": "AANobbMI",
+      "soloCliente": true
+    },
+    {
+      "archivo": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "titulo": "Not Enough Animations",
+      "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+      "tamano": 1870785,
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "modrinth": "MPCX6s5C",
+      "soloCliente": true
+    },
+    {
+      "archivo": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "titulo": "3D Skin Layers",
+      "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
+      "tamano": 1905793,
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "modrinth": "zV5r3pPn",
+      "soloCliente": true
+    },
+    {
+      "archivo": "fwa+1.21.1-neoforge-1.3.17.jar",
+      "titulo": "Fancy World Animations [FWA]",
+      "sha1": "575fcf79146ed5c88980ccad3f297b828b671c1b",
+      "tamano": 418288,
+      "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/zqqhGJgc/fwa%2B1.21.1-neoforge-1.3.17.jar",
+      "modrinth": "IAzUFvS6",
+      "soloCliente": true
+    },
+    {
+      "archivo": "a_good_place-1.21-1.2.6-neoforge.jar",
+      "titulo": "A Good Place",
+      "sha1": "3b5d2739f0c2428ad5145ba89d29a2f93b9747b5",
+      "tamano": 103243,
+      "url": "https://cdn.modrinth.com/data/BwPeriwJ/versions/vERjAa36/a_good_place-1.21-1.2.6-neoforge.jar",
+      "modrinth": "BwPeriwJ",
+      "soloCliente": true
+    },
+    {
+      "archivo": "SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "titulo": "Subtle Effects",
+      "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
+      "tamano": 3477966,
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "modrinth": "4q8UOK1d",
+      "soloCliente": false
+    },
+    {
+      "archivo": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "titulo": "Fzzy Config",
+      "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+      "tamano": 2392720,
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "modrinth": "hYykXjDp",
+      "soloCliente": false
+    },
+    {
+      "archivo": "kotlinforforge-5.13.0-all.jar",
+      "titulo": "Kotlin for Forge",
+      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+      "tamano": 7364729,
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+      "modrinth": "ordsPcFz",
+      "soloCliente": false
+    },
+    {
+      "archivo": "vaportrails-2.4.0.jar",
+      "titulo": "Create Aeronautics: Vapor Trails",
+      "sha1": "c8277dc2dccee0be5bfcb5ae88ed38e867183151",
+      "tamano": 120313,
+      "url": "https://cdn.modrinth.com/data/MuzFaOWv/versions/dr8kBf9e/vaportrails-2.4.0.jar",
+      "modrinth": "MuzFaOWv",
+      "soloCliente": true
+    },
+    {
+      "archivo": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "titulo": "Sound Physics Remastered",
+      "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+      "tamano": 207659,
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "modrinth": "qyVF9oeo",
+      "soloCliente": false
     }
   ],
   "archivos": [
