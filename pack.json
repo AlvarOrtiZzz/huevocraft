@@ -268,8 +268,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "60dcea4d81ae5ee0231bd51bdc3322362aa5cdfd",
-      "tamano": 317238,
+      "sha1": "d947dd5ff0dd6f944b05edcd7a082dff8546553d",
+      "tamano": 325586,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -506,6 +506,24 @@
       "tamano": 786009,
       "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
       "modrinth": "MBAkmtvl",
+      "soloCliente": false
+    },
+    {
+      "archivo": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "titulo": "Xaero\u0027s Minimap",
+      "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+      "tamano": 2186351,
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "modrinth": "1bokaNcj",
+      "soloCliente": false
+    },
+    {
+      "archivo": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "titulo": "Xaero\u0027s World Map",
+      "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+      "tamano": 1427078,
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "modrinth": "NcUtCpym",
       "soloCliente": false
     }
   ],
