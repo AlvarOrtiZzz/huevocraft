@@ -19,6 +19,15 @@
   },
   "mods": [
     {
+      "archivo": "artifacts-neoforge-13.2.5.jar",
+      "titulo": "Artifacts",
+      "sha1": "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
+      "tamano": 1086922,
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
+      "modrinth": "P0Mu4wcQ",
+      "soloCliente": false
+    },
+    {
       "archivo": "tombstone-neoforge-1.21.1-9.5.6.jar",
       "titulo": "Corail Tombstone",
       "sha1": "d830d16caa20b0d23a44ed6b1d339bc22afc2460",
@@ -237,8 +246,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "b41b33f8a640a9d45eba69722fe503f5586b55c4",
-      "tamano": 2567941,
+      "sha1": "b41b4740267ef4d1e70a5548ba4455a56d3821eb",
+      "tamano": 2577663,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -795,6 +804,18 @@
     }
   ],
   "archivos": [
+    {
+      "ruta": "config/artifacts/general.toml",
+      "sha1": "e5013cc1e7414ce77bf0e654693857e41eb90f4e",
+      "tamano": 125,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/artifacts/items.toml",
+      "sha1": "8b95aa14e222ebc1082b03233ec73ff2e79f3af6",
+      "tamano": 2082,
+      "unaVez": false
+    },
     {
       "ruta": "config/drippyloadingscreen/options.txt",
       "sha1": "990627bf9d42e8d347c4b87d77d8116d41745bb9",
