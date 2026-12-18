@@ -808,6 +808,12 @@
       "unaVez": false
     },
     {
+      "ruta": "config/create-client.toml",
+      "sha1": "b4a0c6c75136b9b62a56c128c0b50d8617e8d1ee",
+      "tamano": 4795,
+      "unaVez": false
+    },
+    {
       "ruta": "config/drippyloadingscreen/options.txt",
       "sha1": "990627bf9d42e8d347c4b87d77d8116d41745bb9",
       "tamano": 4668,
@@ -1093,6 +1099,12 @@
       "ruta": "config/sable-client.toml",
       "sha1": "a12f862ee105c705029c9f53fa772c6c73ec3a2f",
       "tamano": 946,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/supplementaries-client.toml",
+      "sha1": "0682d8d8593e4793c03a5ef56cfb36ce2fd75226",
+      "tamano": 9307,
       "unaVez": false
     },
     {
