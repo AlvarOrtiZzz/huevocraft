@@ -1,0 +1,33 @@
+# HuevoCraft - balance de Corail Tombstone 9.5.6
+[player_death]
+pvp_unlock_grave = false
+restore_effects_on_death = false
+prevent_death_outside_world_border = false
+prevent_death_outside_build_height = false
+chance_mob_on_grave_recovery = 0
+pvp_stolen_xp = 0
+chance_loss_on_death = 0
+percent_loss_on_death = 0
+nerf_ghostly_shape_teleport_with_key = true
+
+[decorative_grave]
+allow_grave_gardian = false
+soul_time = 20
+soul_chance = 10
+
+[general]
+teleport_dim = false
+cooldown_request_teleport = -1
+cooldown_teleport_death = -1
+knowledge_reduce_phantom_spawn = false
+
+[magic_item]
+can_recycle_damaged_item = false
+can_disenchant_enchanted_book = false
+
+[loot]
+only_vanilla_for_equipment = true
+max_xp_lost_page = 500
+
+[compatibility]
+curio_auto_equip = true
