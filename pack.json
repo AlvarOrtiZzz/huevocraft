@@ -246,8 +246,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "b41b4740267ef4d1e70a5548ba4455a56d3821eb",
-      "tamano": 2577663,
+      "sha1": "e6ab5f74867eaf0f2d541fa4b17c88ad7b6178b8",
+      "tamano": 2579496,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -322,15 +322,6 @@
       "tamano": 1298426,
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
       "modrinth": "AANobbMI",
-      "soloCliente": true
-    },
-    {
-      "archivo": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-      "titulo": "Not Enough Animations",
-      "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
-      "tamano": 1870785,
-      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-      "modrinth": "MPCX6s5C",
       "soloCliente": true
     },
     {
