@@ -796,18 +796,6 @@
   ],
   "archivos": [
     {
-      "ruta": "config/tombstone-common.toml",
-      "sha1": "3ec49f95008534fb8d27fcdc1401a12c264f7040",
-      "tamano": 757,
-      "unaVez": false
-    },
-    {
-      "ruta": "config/tombstone-server.toml",
-      "sha1": "74f8b6fc3f956631b2f8d1c4e07915aa4807ef4b",
-      "tamano": 1737,
-      "unaVez": false
-    },
-    {
       "ruta": "config/drippyloadingscreen/options.txt",
       "sha1": "990627bf9d42e8d347c4b87d77d8116d41745bb9",
       "tamano": 4668,
@@ -1093,6 +1081,18 @@
       "ruta": "config/sable-client.toml",
       "sha1": "a12f862ee105c705029c9f53fa772c6c73ec3a2f",
       "tamano": 946,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/tombstone-common.toml",
+      "sha1": "3ec49f95008534fb8d27fcdc1401a12c264f7040",
+      "tamano": 757,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/tombstone-server.toml",
+      "sha1": "74f8b6fc3f956631b2f8d1c4e07915aa4807ef4b",
+      "tamano": 1737,
       "unaVez": false
     },
     {
