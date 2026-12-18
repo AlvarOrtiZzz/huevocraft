@@ -307,15 +307,6 @@
       "soloCliente": true
     },
     {
-      "archivo": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-      "titulo": "Not Enough Animations",
-      "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
-      "tamano": 1870785,
-      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-      "modrinth": "MPCX6s5C",
-      "soloCliente": true
-    },
-    {
       "archivo": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
       "titulo": "3D Skin Layers",
       "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
