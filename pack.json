@@ -640,15 +640,6 @@
       "soloCliente": true
     },
     {
-      "archivo": "architectury-13.0.12-neoforge.jar",
-      "titulo": "Architectury API",
-      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
-      "tamano": 584731,
-      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
-      "modrinth": "lhGA9TYQ",
-      "soloCliente": false
-    },
-    {
       "archivo": "DungeonsArise-1.21.1-2.1.68-release.jar",
       "titulo": "When Dungeons Arise",
       "sha1": "c651339154da7b9e9cf47a80fdef22c4d59cad5c",
@@ -730,15 +721,6 @@
       "soloCliente": false
     },
     {
-      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
-      "titulo": "Geckolib",
-      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
-      "tamano": 639024,
-      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
-      "modrinth": "8BmcQJ2H",
-      "soloCliente": false
-    },
-    {
       "archivo": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
       "titulo": "YUNG\u0027s API",
       "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
@@ -754,6 +736,42 @@
       "tamano": 2215572,
       "url": "https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar",
       "modrinth": "8YcE8y4T",
+      "soloCliente": false
+    },
+    {
+      "archivo": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+      "titulo": "Critters and Companions",
+      "sha1": "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9",
+      "tamano": 2100021,
+      "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+      "modrinth": "Yd4wb5wZ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "architectury-13.0.12-neoforge.jar",
+      "titulo": "Architectury API",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "tamano": 584731,
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "modrinth": "lhGA9TYQ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "titulo": "Geckolib",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "tamano": 639024,
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "modrinth": "8BmcQJ2H",
+      "soloCliente": false
+    },
+    {
+      "archivo": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "titulo": "YetAnotherConfigLib (YACL)",
+      "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+      "tamano": 1118651,
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "modrinth": "1eAoo2KR",
       "soloCliente": false
     }
   ],
