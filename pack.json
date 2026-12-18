@@ -14,8 +14,8 @@
   "iconoSha1": "8f0e2894c140017ad8d43488f9569df5e29837d0",
   "launcher": {
     "archivo": "launcher/launcher.exe",
-    "sha1": "26d277d28ed52e68b718bdba51c8d5670436bc38",
-    "version": "2.0.0.0"
+    "sha1": "ec28898e1ac3eeed9f0f7f7649b3e11832787ae4",
+    "version": "2.1.0.0"
   },
   "mods": [
     {
@@ -710,6 +710,43 @@
       "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/MMcDASmX/codxlib-1.6.1-neoforge%2B1.21.1.jar",
       "modrinth": "6oyMM4yX",
       "soloCliente": false
+    },
+    {
+      "archivo": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "titulo": "Terralith",
+      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
+      "tamano": 2814865,
+      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "modrinth": "8oi3bsk5",
+      "soloCliente": false
+    },
+    {
+      "archivo": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "titulo": "Lithostitched",
+      "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+      "tamano": 1023751,
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+      "modrinth": "XaDC71GB",
+      "soloCliente": false
+    },
+    {
+      "archivo": "punchy-moves-1.1-neoforge-1.21.1.jar",
+      "titulo": "Punchy! Moves",
+      "sha1": "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00",
+      "tamano": 1283500,
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar",
+      "modrinth": "mzgtK8pY",
+      "soloCliente": false
+    }
+  ],
+  "recursos": [
+    {
+      "archivo": "Fluid \u0026 Foolish 1.0.1.zip",
+      "titulo": "Fluid \u0026 Foolish",
+      "sha1": "45a52f5456bc56686e1587dcc182c3e4601baec8",
+      "tamano": 1881476,
+      "url": "https://cdn.modrinth.com/data/fQdwNxte/versions/UAp4jRDk/Fluid%20%26%20Foolish%201.0.1.zip",
+      "modrinth": "fQdwNxte"
     }
   ],
   "archivos": [
