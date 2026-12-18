@@ -307,6 +307,15 @@
       "soloCliente": true
     },
     {
+      "archivo": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "titulo": "Not Enough Animations",
+      "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+      "tamano": 1870785,
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "modrinth": "MPCX6s5C",
+      "soloCliente": true
+    },
+    {
       "archivo": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
       "titulo": "3D Skin Layers",
       "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
@@ -559,15 +568,6 @@
       "soloCliente": false
     },
     {
-      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
-      "titulo": "Geckolib",
-      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
-      "tamano": 639024,
-      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
-      "modrinth": "8BmcQJ2H",
-      "soloCliente": false
-    },
-    {
       "archivo": "simplycataclysm-1.0.2+1.21.1+neoforge.jar",
       "titulo": "Simply Swords: Cataclysm",
       "sha1": "a2aa0f82ae3a9be2f43a4d47b3cb2201dd4e1469",
@@ -676,15 +676,6 @@
       "soloCliente": false
     },
     {
-      "archivo": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "titulo": "YUNG\u0027s API",
-      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
-      "tamano": 413763,
-      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "modrinth": "Ua7DFN59",
-      "soloCliente": false
-    },
-    {
       "archivo": "alexscaves-1.1.3-neoforge+1.21.1.jar",
       "titulo": "Alex\u0027s Caves Continued",
       "sha1": "830099d350b8e80860a952e8491714ff7d78d957",
@@ -730,12 +721,39 @@
       "soloCliente": false
     },
     {
-      "archivo": "naturalist-2.0.7-neoforge-1.21.1.jar",
-      "titulo": "Naturalist",
-      "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
-      "tamano": 11347884,
-      "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
-      "modrinth": "F8BQNPWX",
+      "archivo": "wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
+      "titulo": "Wandering Ribbit",
+      "sha1": "ef3c04ccf5291dea85de27730b08091a19b587a3",
+      "tamano": 227644,
+      "url": "https://cdn.modrinth.com/data/qYSYk2ef/versions/5UAFxKiu/wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
+      "modrinth": "qYSYk2ef",
+      "soloCliente": false
+    },
+    {
+      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "titulo": "Geckolib",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "tamano": 639024,
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "modrinth": "8BmcQJ2H",
+      "soloCliente": false
+    },
+    {
+      "archivo": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "titulo": "YUNG\u0027s API",
+      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+      "tamano": 413763,
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "modrinth": "Ua7DFN59",
+      "soloCliente": false
+    },
+    {
+      "archivo": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "titulo": "Ribbits",
+      "sha1": "22dfd6a52d31bcab58b93c2d4a637ae1b2a01895",
+      "tamano": 2215572,
+      "url": "https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "modrinth": "8YcE8y4T",
       "soloCliente": false
     }
   ],
