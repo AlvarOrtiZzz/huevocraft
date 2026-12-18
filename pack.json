@@ -19,6 +19,15 @@
   },
   "mods": [
     {
+      "archivo": "tombstone-neoforge-1.21.1-9.5.6.jar",
+      "titulo": "Corail Tombstone",
+      "sha1": "d830d16caa20b0d23a44ed6b1d339bc22afc2460",
+      "tamano": 2520705,
+      "url": "https://cdn.modrinth.com/data/YT5K34AB/versions/e68NhQJm/tombstone-neoforge-1.21.1-9.5.6.jar",
+      "modrinth": "YT5K34AB",
+      "soloCliente": false
+    },
+    {
       "archivo": "drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
       "titulo": "Drippy Loading Screen",
       "sha1": "4f1c245300e6c267fc0f6876d6a7c523fbece091",
