@@ -109,30 +109,12 @@
       "soloCliente": false
     },
     {
-      "archivo": "sable-neoforge-1.21.1-2.0.6.jar",
-      "titulo": "Sable",
-      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
-      "tamano": 12986135,
-      "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
-      "modrinth": "T9PomCSv",
-      "soloCliente": false
-    },
-    {
       "archivo": "vista-1.21.1-6.1.0-neoforge.jar",
       "titulo": "vista",
       "sha1": "22b4054d5d222f6e56aaefe6ad4b639678137d1f",
       "tamano": 5966522,
       "url": "https://cdn.modrinth.com/data/zuARv1N7/versions/MwNhuimK/vista-1.21.1-6.1.0-neoforge.jar",
       "modrinth": "zuARv1N7",
-      "soloCliente": false
-    },
-    {
-      "archivo": "moonlight-1.21.1-3.9.6-neoforge.jar",
-      "titulo": "Moonlight Lib",
-      "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
-      "tamano": 2394413,
-      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
-      "modrinth": "twkfQtEc",
       "soloCliente": false
     },
     {
@@ -208,24 +190,6 @@
       "soloCliente": false
     },
     {
-      "archivo": "curios-neoforge-9.6.1+1.21.1.jar",
-      "titulo": "Curios API",
-      "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
-      "tamano": 411934,
-      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
-      "modrinth": "vvuO3ImH",
-      "soloCliente": false
-    },
-    {
-      "archivo": "architectury-13.0.12-neoforge.jar",
-      "titulo": "Architectury API",
-      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
-      "tamano": 584731,
-      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
-      "modrinth": "lhGA9TYQ",
-      "soloCliente": false
-    },
-    {
       "archivo": "anthology-1.2.0+1.21.1-neoforge.jar",
       "titulo": "Anthology: Time \u0026 Space API",
       "sha1": "826d4ce2854a404d679a2f71e00a33832e297f3d",
@@ -262,19 +226,10 @@
       "soloCliente": false
     },
     {
-      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
-      "titulo": "Geckolib",
-      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
-      "tamano": 639024,
-      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
-      "modrinth": "8BmcQJ2H",
-      "soloCliente": false
-    },
-    {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "d947dd5ff0dd6f944b05edcd7a082dff8546553d",
-      "tamano": 325586,
+      "sha1": "bf2f6b9cc5efdd57dab0ce892e22c2e585c43946",
+      "tamano": 346462,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -397,24 +352,6 @@
       "soloCliente": false
     },
     {
-      "archivo": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
-      "titulo": "Fzzy Config",
-      "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
-      "tamano": 2392720,
-      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
-      "modrinth": "hYykXjDp",
-      "soloCliente": false
-    },
-    {
-      "archivo": "kotlinforforge-5.13.0-all.jar",
-      "titulo": "Kotlin for Forge",
-      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
-      "tamano": 7364729,
-      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
-      "modrinth": "ordsPcFz",
-      "soloCliente": false
-    },
-    {
       "archivo": "vaportrails-2.4.0.jar",
       "titulo": "Create Aeronautics: Vapor Trails",
       "sha1": "c8277dc2dccee0be5bfcb5ae88ed38e867183151",
@@ -529,6 +466,249 @@
       "tamano": 1427078,
       "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "modrinth": "NcUtCpym",
+      "soloCliente": false
+    },
+    {
+      "archivo": "Frozen_Dominion-neoforge-1.21.1-1.3.4.jar",
+      "titulo": "Frozen_Dominion-neoforge-1.21.1-1.3.4",
+      "sha1": "82819b187ff46b9e1be1ab1276b198719462eb61",
+      "tamano": 86681171,
+      "url": "",
+      "modrinth": "",
+      "soloCliente": false
+    },
+    {
+      "archivo": "legendary_monsters-2.2.4 MC 1.21.1.jar",
+      "titulo": "Legendary Monsters",
+      "sha1": "85778d7f4b7c1546279be9374be3b71b47e2c47d",
+      "tamano": 44757511,
+      "url": "https://cdn.modrinth.com/data/9d9Bkqva/versions/zkH9rSlF/legendary_monsters-2.2.4%20MC%201.21.1.jar",
+      "modrinth": "9d9Bkqva",
+      "soloCliente": false
+    },
+    {
+      "archivo": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "titulo": "Simple Voice Chat",
+      "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+      "tamano": 4918442,
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "modrinth": "9eGKb6K1",
+      "soloCliente": false
+    },
+    {
+      "archivo": "chipped-neoforge-1.21.1-4.0.2.jar",
+      "titulo": "Chipped",
+      "sha1": "6f5395f58139802edfde7cb9170279f92f291971",
+      "tamano": 15020578,
+      "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar",
+      "modrinth": "BAscRYKm",
+      "soloCliente": false
+    },
+    {
+      "archivo": "athena-neoforge-1.21.1-4.0.6.jar",
+      "titulo": "Athena",
+      "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b",
+      "tamano": 99944,
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/dJgL278E/athena-neoforge-1.21.1-4.0.6.jar",
+      "modrinth": "b1ZV3DIJ",
+      "soloCliente": true
+    },
+    {
+      "archivo": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "titulo": "Resourceful Lib",
+      "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+      "tamano": 484332,
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "modrinth": "G1hIVOrD",
+      "soloCliente": false
+    },
+    {
+      "archivo": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+      "titulo": "Supplementaries",
+      "sha1": "d83da9f46b2125f6ebb9a9161db25e674b29e54c",
+      "tamano": 13947648,
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/GwU2U74d/supplementaries-1.21.1-4.1.7-neoforge.jar",
+      "modrinth": "fFEIiSDQ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "titulo": "Moonlight Lib",
+      "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
+      "tamano": 2394413,
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+      "modrinth": "twkfQtEc",
+      "soloCliente": false
+    },
+    {
+      "archivo": "aero_cam_sync-1.4.0.jar",
+      "titulo": "Aeronautics Camera Sync",
+      "sha1": "d2abb5fee04cfc0b71aace1cba9fd426e49babf4",
+      "tamano": 912604,
+      "url": "https://cdn.modrinth.com/data/ZGxtWu73/versions/UbgVQ0qd/aero_cam_sync-1.4.0.jar",
+      "modrinth": "ZGxtWu73",
+      "soloCliente": false
+    },
+    {
+      "archivo": "sable-neoforge-1.21.1-2.0.6.jar",
+      "titulo": "Sable",
+      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
+      "tamano": 12986135,
+      "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
+      "modrinth": "T9PomCSv",
+      "soloCliente": false
+    },
+    {
+      "archivo": "mowziesmobs-1.21.1-1.8.2.jar",
+      "titulo": "Mowzie\u0027s Mobs",
+      "sha1": "d64475cd77444b056ece6472c79d40293dc63c6c",
+      "tamano": 36042925,
+      "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar",
+      "modrinth": "BFbX9xcm",
+      "soloCliente": false
+    },
+    {
+      "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "titulo": "Geckolib",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "tamano": 639024,
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "modrinth": "8BmcQJ2H",
+      "soloCliente": false
+    },
+    {
+      "archivo": "simplycataclysm-1.0.2+1.21.1+neoforge.jar",
+      "titulo": "Simply Swords: Cataclysm",
+      "sha1": "a2aa0f82ae3a9be2f43a4d47b3cb2201dd4e1469",
+      "tamano": 272904,
+      "url": "https://cdn.modrinth.com/data/iAWmQpER/versions/JcufHZkm/simplycataclysm-1.0.2%2B1.21.1%2Bneoforge.jar",
+      "modrinth": "iAWmQpER",
+      "soloCliente": false
+    },
+    {
+      "archivo": "L_Ender\u0027s Cataclysm 1.21.1-3.33.jar",
+      "titulo": "L_Ender\u0027s Cataclysm",
+      "sha1": "f0310277167c82fd16a5c2bab220b5c5c262f133",
+      "tamano": 73375667,
+      "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar",
+      "modrinth": "46KJle7n",
+      "soloCliente": false
+    },
+    {
+      "archivo": "lionfishapi-3.1.jar",
+      "titulo": "Lionfish-API",
+      "sha1": "353ca00ed118eb67cf11085abbbd699884722326",
+      "tamano": 91596,
+      "url": "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar",
+      "modrinth": "FoVacERa",
+      "soloCliente": false
+    },
+    {
+      "archivo": "curios-neoforge-9.6.1+1.21.1.jar",
+      "titulo": "Curios API",
+      "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+      "tamano": 411934,
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+      "modrinth": "vvuO3ImH",
+      "soloCliente": false
+    },
+    {
+      "archivo": "simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "titulo": "Simply Swords",
+      "sha1": "05b074ff774467f1fe9fb5592151b7845c321cbc",
+      "tamano": 16282660,
+      "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "modrinth": "bK3Ubu9p",
+      "soloCliente": false
+    },
+    {
+      "archivo": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "titulo": "Fzzy Config",
+      "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+      "tamano": 2392720,
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "modrinth": "hYykXjDp",
+      "soloCliente": false
+    },
+    {
+      "archivo": "kotlinforforge-5.13.0-all.jar",
+      "titulo": "Kotlin for Forge",
+      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+      "tamano": 7364729,
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+      "modrinth": "ordsPcFz",
+      "soloCliente": false
+    },
+    {
+      "archivo": "SimplyTooltips-neoforge-0.1.5.jar",
+      "titulo": "Simply Tooltips",
+      "sha1": "6227453d5b628b1009d6ec516a0da5b588849744",
+      "tamano": 5512986,
+      "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar",
+      "modrinth": "6avVoBVB",
+      "soloCliente": true
+    },
+    {
+      "archivo": "architectury-13.0.12-neoforge.jar",
+      "titulo": "Architectury API",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "tamano": 584731,
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "modrinth": "lhGA9TYQ",
+      "soloCliente": false
+    },
+    {
+      "archivo": "DungeonsArise-1.21.1-2.1.68-release.jar",
+      "titulo": "When Dungeons Arise",
+      "sha1": "c651339154da7b9e9cf47a80fdef22c4d59cad5c",
+      "tamano": 11842679,
+      "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/XIRJSFQ0/DungeonsArise-1.21.1-2.1.68-release.jar",
+      "modrinth": "8DfbfASn",
+      "soloCliente": false
+    },
+    {
+      "archivo": "dungeons-and-taverns-v4.4.4.jar",
+      "titulo": "Dungeons and Taverns",
+      "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3",
+      "tamano": 24859622,
+      "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar",
+      "modrinth": "tpehi7ww",
+      "soloCliente": false
+    },
+    {
+      "archivo": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "titulo": "YUNG\u0027s Better Dungeons",
+      "sha1": "73a660c13063450e555e5e2c015ae24d606b32b4",
+      "tamano": 782160,
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "modrinth": "o1C1Dkj5",
+      "soloCliente": false
+    },
+    {
+      "archivo": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "titulo": "YUNG\u0027s API",
+      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+      "tamano": 413763,
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "modrinth": "Ua7DFN59",
+      "soloCliente": false
+    },
+    {
+      "archivo": "alexscaves-1.1.3-neoforge+1.21.1.jar",
+      "titulo": "Alex\u0027s Caves Continued",
+      "sha1": "830099d350b8e80860a952e8491714ff7d78d957",
+      "tamano": 75290877,
+      "url": "https://cdn.modrinth.com/data/cO2CvXug/versions/ReYW4B9C/alexscaves-1.1.3-neoforge%2B1.21.1.jar",
+      "modrinth": "cO2CvXug",
+      "soloCliente": false
+    },
+    {
+      "archivo": "codxlib-1.6.1-neoforge+1.21.1.jar",
+      "titulo": "CodxLib",
+      "sha1": "d11c51c10d86420c4ba9a18ce42b5b7bbc1fd3ca",
+      "tamano": 193045,
+      "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/MMcDASmX/codxlib-1.6.1-neoforge%2B1.21.1.jar",
+      "modrinth": "6oyMM4yX",
       "soloCliente": false
     }
   ],
