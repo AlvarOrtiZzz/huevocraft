@@ -1033,6 +1033,12 @@
       "unaVez": false
     },
     {
+      "ruta": "config/sable-client.toml",
+      "sha1": "a12f862ee105c705029c9f53fa772c6c73ec3a2f",
+      "tamano": 946,
+      "unaVez": false
+    },
+    {
       "ruta": "resourcepacks/FreshAnimations.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
       "tamano": 742790,
