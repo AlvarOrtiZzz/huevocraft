@@ -8,8 +8,8 @@
   "ram": 6,
   "color": "#D12F3C",
   "novedades": "En proceso",
-  "fondo": "",
-  "fondoSha1": "",
+  "fondo": "fondo.jpg",
+  "fondoSha1": "4b738cb5e6765aa7cade56407dc9b4702ad0a151",
   "icono": "icono.png",
   "iconoSha1": "8f0e2894c140017ad8d43488f9569df5e29837d0",
   "launcher": {
@@ -246,8 +246,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "63675624206cff49b53dae18ef930fe229287c27",
-      "tamano": 2607923,
+      "sha1": "758bd69dd8a5cac6615098ca35a869f75dcf0abb",
+      "tamano": 2619058,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -1007,8 +1007,8 @@
     },
     {
       "ruta": "config/fancymenu/assets/huevocraft_menu.mp4",
-      "sha1": "c745331b9ab9c12589d1e0b75250d0b38c7118ea",
-      "tamano": 14945075,
+      "sha1": "d0891e56462c7e11999def2d9d2c1c711683e226",
+      "tamano": 17538207,
       "unaVez": false
     },
     {
@@ -1060,6 +1060,12 @@
       "unaVez": false
     },
     {
+      "ruta": "config/fancymenu/assets/novedades/trailer.mp4",
+      "sha1": "99164ffe9a79efcaf60c8a79bb8ce683a14da450",
+      "tamano": 75869791,
+      "unaVez": false
+    },
+    {
       "ruta": "config/fancymenu/custom_gui_screens.txt",
       "sha1": "b006245d10ad3fd63ad792ed8d45d501fa311aea",
       "tamano": 287,
@@ -1085,8 +1091,8 @@
     },
     {
       "ruta": "config/fancymenu/customization/huevocraft_novedades.txt",
-      "sha1": "8616aeda7519858998e3f1db0601462d1851e908",
-      "tamano": 3298,
+      "sha1": "84dcada6530466e15fa9c638f561b1884150c6ad",
+      "tamano": 4087,
       "unaVez": false
     },
     {

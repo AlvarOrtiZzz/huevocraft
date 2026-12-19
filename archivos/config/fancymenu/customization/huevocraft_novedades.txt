@@ -127,7 +127,7 @@ element {
   element_type = custom_button
   instance_identifier = hc_nov_volver
   anchor_point = mid-centered
-  x = -66
+  x = 4
   y = 83
   width = 132
   height = 22
@@ -142,4 +142,25 @@ element {
   button_element_executable_block_identifier = hc_nov_volver_bloque
   [executable_block:hc_nov_volver_bloque][type:generic] = [executables:hc_nov_volver_accion;]
   [executable_action_instance:hc_nov_volver_accion][action_type:closegui] = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = hc_nov_trailer
+  anchor_point = mid-centered
+  x = -136
+  y = 83
+  width = 132
+  height = 22
+  should_be_affected_by_decoration_overlays = false
+  label = Ver tráiler
+  navigatable = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/hc_winter_novedades.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/hc_winter_novedades_hover.png
+  label_base_color = #FFF1D1
+  label_hover_color = #FFF0B8
+  label_shadow = true
+  button_element_executable_block_identifier = hc_nov_trailer_bloque
+  [executable_block:hc_nov_trailer_bloque][type:generic] = [executables:hc_nov_trailer_accion;]
+  [executable_action_instance:hc_nov_trailer_accion][action_type:opengui] = com.huevocraft.trailer.TrailerScreen
 }
