@@ -791,6 +791,15 @@
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
       "modrinth": "1eAoo2KR",
       "soloCliente": false
+    },
+    {
+      "archivo": "immersive_portals_revamped-2.10.7.jar",
+      "titulo": "immersive_portals_revamped-2.10.7",
+      "sha1": "137d261f3e7b2ea1565df7a55e0577be98be396d",
+      "tamano": 11004633,
+      "url": "",
+      "modrinth": "",
+      "soloCliente": false
     }
   ],
   "recursos": [
@@ -1217,6 +1226,12 @@
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
       "tamano": 742790,
       "unaVez": false
+    },
+    {
+      "ruta": "config/immersive_portals.json",
+      "sha1": "278fc1f63025ba658c2cf8af0901231917712b16",
+      "tamano": 329,
+      "unaVez": true
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "maxPortalLayer": 2,
+  "portalViewDistance": 8,
+  "portalFrameRateTarget": 60,
+  "simpleNestedPortalViews": true,
+  "portalViewShadows": "terrainOnly",
+  "netherPortalMode": "vanilla",
+  "endPortalMode": "vanilla",
+  "enableMirrorCreation": false,
+  "portalWandUsableOnSurvivalMode": false,
+  "indirectLoadingRadiusCap": 6
+}
