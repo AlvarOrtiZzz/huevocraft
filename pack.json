@@ -14,10 +14,19 @@
   "iconoSha1": "8f0e2894c140017ad8d43488f9569df5e29837d0",
   "launcher": {
     "archivo": "launcher/launcher.exe",
-    "sha1": "25ba7a679ff2f75460448203853431c8011b10d2",
-    "version": "2.3.8.0"
+    "sha1": "45d2daccac6f264d3649ca40b8ed10711b8a2121",
+    "version": "2.4.0.0"
   },
   "mods": [
+    {
+      "archivo": "showthelyrics-2.2.3-1.21.1-neoforge.jar",
+      "titulo": "Show the Lyrics",
+      "sha1": "455f1ad6e884aa111cdd59c86a37070427238b7d",
+      "tamano": 2463267,
+      "url": "https://edge.forgecdn.net/files/10424/170/showthelyrics-2.2.3-1.21.1-neoforge.jar",
+      "modrinth": "",
+      "soloCliente": true
+    },
     {
       "archivo": "artifacts-neoforge-13.2.5.jar",
       "titulo": "Artifacts",
@@ -246,8 +255,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "5cd41595f93b90a515be864bbe98635d8b7c52dd",
-      "tamano": 2630145,
+      "sha1": "5cb533ef6dccd2ca3a3139bc5a3245a07099a08a",
+      "tamano": 2662509,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -794,6 +803,7 @@
       "modrinth": "fQdwNxte"
     }
   ],
+  "shaders": [],
   "archivos": [
     {
       "ruta": "config/artifacts/general.toml",
@@ -1073,8 +1083,8 @@
     },
     {
       "ruta": "config/fancymenu/customizablemenus.txt",
-      "sha1": "becf0506a11598157f55da3e7b70734308f7117d",
-      "tamano": 149,
+      "sha1": "79ff69f781051c91040d075c2585e9034d57bdc6",
+      "tamano": 198,
       "unaVez": false
     },
     {
@@ -1093,6 +1103,12 @@
       "ruta": "config/fancymenu/customization/huevocraft_novedades.txt",
       "sha1": "84dcada6530466e15fa9c638f561b1884150c6ad",
       "tamano": 4087,
+      "unaVez": false
+    },
+    {
+      "ruta": "config/fancymenu/customization/huevocraft_personalizacion_pausa.txt",
+      "sha1": "b25945495abce1c36a29b97a731e608e0365bca2",
+      "tamano": 2107,
       "unaVez": false
     },
     {
