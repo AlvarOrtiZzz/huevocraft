@@ -255,8 +255,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "41c2db2bf86f5fd0b0d5aeafc5490510134c7151",
-      "tamano": 2665485,
+      "sha1": "bf421c49f3abcb89e7180388df4ad0a465558a95",
+      "tamano": 2671244,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -493,15 +493,6 @@
       "tamano": 86681171,
       "url": "",
       "modrinth": "",
-      "soloCliente": false
-    },
-    {
-      "archivo": "legendary_monsters-2.2.4 MC 1.21.1.jar",
-      "titulo": "Legendary Monsters",
-      "sha1": "85778d7f4b7c1546279be9374be3b71b47e2c47d",
-      "tamano": 44757511,
-      "url": "https://cdn.modrinth.com/data/9d9Bkqva/versions/zkH9rSlF/legendary_monsters-2.2.4%20MC%201.21.1.jar",
-      "modrinth": "9d9Bkqva",
       "soloCliente": false
     },
     {
@@ -799,6 +790,15 @@
       "tamano": 11004633,
       "url": "",
       "modrinth": "",
+      "soloCliente": false
+    },
+    {
+      "archivo": "legendary_monsters-2.2.4 MC 1.21.1.jar",
+      "titulo": "Legendary Monsters",
+      "sha1": "85778d7f4b7c1546279be9374be3b71b47e2c47d",
+      "tamano": 44757511,
+      "url": "https://cdn.modrinth.com/data/9d9Bkqva/versions/zkH9rSlF/legendary_monsters-2.2.4%20MC%201.21.1.jar",
+      "modrinth": "9d9Bkqva",
       "soloCliente": false
     }
   ],
