@@ -255,8 +255,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "b80ae64fda7a176044f58db5cb48bafaf489e76a",
-      "tamano": 2663792,
+      "sha1": "41c2db2bf86f5fd0b0d5aeafc5490510134c7151",
+      "tamano": 2665485,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -1198,6 +1198,12 @@
       "unaVez": false
     },
     {
+      "ruta": "config/immersive_portals.json",
+      "sha1": "fff3dd796b1e8866d628973091e8df3bf8c8ed12",
+      "tamano": 387,
+      "unaVez": false
+    },
+    {
       "ruta": "config/sable-client.toml",
       "sha1": "a12f862ee105c705029c9f53fa772c6c73ec3a2f",
       "tamano": 946,
@@ -1226,12 +1232,6 @@
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
       "tamano": 742790,
       "unaVez": false
-    },
-    {
-      "ruta": "config/immersive_portals.json",
-      "sha1": "278fc1f63025ba658c2cf8af0901231917712b16",
-      "tamano": 329,
-      "unaVez": true
     }
   ]
 }

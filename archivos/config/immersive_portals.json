@@ -1,0 +1,14 @@
+{
+  "portalPerformancePreset": "custom",
+  "maxPortalLayer": 1,
+  "portalDrawDistance": 2,
+  "portalViewDistance": 5,
+  "portalFrameRateTarget": 60,
+  "simpleNestedPortalViews": true,
+  "portalViewShadows": "off",
+  "netherPortalMode": "vanilla",
+  "endPortalMode": "vanilla",
+  "enableMirrorCreation": false,
+  "portalWandUsableOnSurvivalMode": false,
+  "indirectLoadingRadiusCap": 3
+}
