@@ -255,8 +255,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "32442de8489c9c1f2befc4e49271979bd8bbbb10",
-      "tamano": 6048554,
+      "sha1": "b610f8ae93cea6ddd60615a8d698ec4b7bef46f6",
+      "tamano": 6052227,
       "url": "",
       "modrinth": "",
       "soloCliente": false
@@ -1223,8 +1223,8 @@
     },
     {
       "ruta": "config/tombstone-server.toml",
-      "sha1": "74f8b6fc3f956631b2f8d1c4e07915aa4807ef4b",
-      "tamano": 1737,
+      "sha1": "4b28948fe01b1123f0d67a6619bbeb4e2b46660c",
+      "tamano": 1738,
       "unaVez": false
     },
     {

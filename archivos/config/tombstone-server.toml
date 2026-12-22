@@ -6,7 +6,7 @@ ghostly_shape_duration = 10
 
 [magic_item]
 chance_enchanted_grave_key = -1
-disable_enchanted_grave_key_recipe = true
+disable_enchanted_grave_key_recipe = false
 scroll_duration = 2400
 scroll_of_knowledge_loss = 50
 tablet_cooldown = 1200
