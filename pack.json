@@ -7,7 +7,7 @@
   "servidor": "HuevoCraft.exaroton.me",
   "ram": 6,
   "color": "#D12F3C",
-  "novedades": "En proceso",
+  "novedades": "Mega actualización de lore que se desbloqueara mas adelante",
   "fondo": "fondo.jpg",
   "fondoSha1": "4b738cb5e6765aa7cade56407dc9b4702ad0a151",
   "icono": "icono.png",
@@ -255,8 +255,8 @@
     {
       "archivo": "huevocraft-1.0.0.jar",
       "titulo": "huevocraft-1.0.0",
-      "sha1": "b610f8ae93cea6ddd60615a8d698ec4b7bef46f6",
-      "tamano": 6052227,
+      "sha1": "5e9277f770d1f66c5f13e7041b1110cbf2c5edc5",
+      "tamano": 22125224,
       "url": "",
       "modrinth": "",
       "soloCliente": false
